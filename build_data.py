@@ -506,12 +506,11 @@ def build_complete_dataset():
             "name": "Grupo Galicia Seguros",
             "short_name": "Galicia Seguros",
             "codes": ["0025", "0589", "0443", "0426"],
-            "merged_codes": ["0443"],
-            "description": "Seguros Galicia, Galicia Seguros, Galicia Retiro",
+            "description": "Seguros Galicia, Galicia Seguros, Galicia Seguros de Retiro, Galicia Retiro",
             "member_labels": {
                 "0025": "Seguros Galicia",
                 "0589": "Galicia Seguros",
-                "0443": "Galicia Seguros de Retiro (fusionada)",
+                "0443": "Galicia Seguros de Retiro",
                 "0426": "Galicia Retiro"
             }
         },
@@ -545,6 +544,8 @@ def build_complete_dataset():
             "name": "Grupo Mapfre",
             "short_name": "Mapfre",
             "codes": ["0213", "0699"],
+            "consolidation_mode": "sister_cross_vpp",
+            "cross_vpp_holders": ["0213"],
             "description": "Mapfre Seguros, Mapfre Vida",
             "member_labels": {
                 "0213": "Mapfre Seguros",
